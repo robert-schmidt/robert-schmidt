@@ -12,7 +12,7 @@ Never considered myself anywhere near exceptional. I'm curious about stuff in ge
 
 Programming never posed a challenge that way.
 
-What's published here as public are mostly derived from my hobbies and curiosities - tech, sustainable growth, cryptography and cryptocurrencies, trading (predictable gambling?), anthropology, family life, etc. 
+What's published here as public are mostly derived from my hobbies and curiosities.
 
 My privates are twice as many.
 
