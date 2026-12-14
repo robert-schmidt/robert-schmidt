@@ -14,8 +14,6 @@ Programming never posed a challenge that way.
 
 What's published here as public are mostly derived from my hobbies and curiosities.
 
-My privates are twice as many.
-
 No promises for anything, use it as it pleases or annoys you, I don't care.
 
 I'm friendly btw.
